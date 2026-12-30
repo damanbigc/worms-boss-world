@@ -1,6 +1,6 @@
 # WORMS: three giant worm bosses made with command blocks
 
-A full boss fight world for Minecraft Java 26.3, made with 2,399 command blocks. No mods, no datapacks. The worm textures are already inside the world.
+A full boss fight world for Minecraft Java 26.3, made with 2,438 command blocks. No mods, no datapacks. The worm textures are already inside the world.
 
 ![The End Worm](End_Worm.jpg)
 
@@ -37,4 +37,4 @@ The hardest one. It makes a black hole.
 - On Brutal you don't heal by yourself.
 - Beat all three and go back to the base room...
 
-Made by Sam & Sam. If you use it in a video, a link back here would be awesome.
+Made by Prism Ultra. If you use it in a video, a link back here would be awesome.
