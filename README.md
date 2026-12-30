@@ -37,4 +37,4 @@ The hardest one. It makes a black hole.
 - On Brutal you don't heal by yourself.
 - Beat all three and go back to the base room...
 
-Made by Prism Ultra. If you use it in a video, a link back here would be awesome.
+Made by Sam & Sam. If you use it in a video, a link back here would be awesome.
